@@ -69,6 +69,7 @@ import ResumeItem from "../components/ResumeItem.astro";
               <Pill>Python</Pill>
               <Pill>Perl</Pill>
             </div>
+          </div>
         </div>
       </div>
     </main>
@@ -85,8 +86,8 @@ import ResumeItem from "../components/ResumeItem.astro";
   }
 
   .c-about__resume {
-    display: grid;
-    grid-template-rows: 1fr 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 2rem;
     padding: 2rem 0;
   }
@@ -95,18 +96,14 @@ import ResumeItem from "../components/ResumeItem.astro";
     margin-bottom: 1rem;
   }
 
-  .c-about__skill-section {
-    grid-column: span 2;
-  }
-
   .c-about__skills {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     justify-content: flex-start;
     gap: 0.5rem;
     align-items: center;
   }
-  
 
   .content {
     padding: 1em;
@@ -121,9 +118,12 @@ import ResumeItem from "../components/ResumeItem.astro";
     .c-about__resume {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      grid-template-rows: unset;
       gap: 2rem;
       padding: 2rem 0;
+    }
+
+    .c-about__skill-section {
+      grid-column: span 2;
     }
   }
 </style>
