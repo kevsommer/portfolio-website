@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-size: 18px;
+  }
+
+  body {
+    font-family: 'JetBrains Mono', Menlo, Monaco, Consolas, 'Courier New', monospace;
+    background-color: #191724;
+    color: #e0def4;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  ::selection {
+    background: rgba(235, 111, 146, 0.2);
+    color: #e0def4;
+  }
+}
+
+@layer components {
+  /* Card surface */
+  .card {
+    background: #1f1d2e;
+    border: 1px solid rgba(224, 222, 244, 0.06);
+    border-radius: 8px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .card:hover {
+    border-color: rgba(235, 111, 146, 0.2);
+    box-shadow: 0 0 24px rgba(235, 111, 146, 0.06);
+  }
+
+  /* Tag pill */
+  .tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    padding: 0.15rem 0.5rem;
+    border: 1px solid rgba(196, 167, 231, 0.2);
+    color: #c4a7e7;
+    border-radius: 2px;
+    letter-spacing: 0.02em;
+  }
+
+  /* Small all-caps section label */
+  .section-label {
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #eb6f92;
+    margin-bottom: 2rem;
+  }
+
+  /* Divider line */
+  .divider {
+    border-top: 1px solid rgba(224, 222, 244, 0.06);
+  }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
