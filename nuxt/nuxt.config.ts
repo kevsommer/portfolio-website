@@ -12,7 +12,7 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
-          content: 'Kevin Sommer – Full Stack Developer based in Düsseldorf, Germany.',
+          content: 'Kevin Sommer – Full Stack Developer based in Berlin, Germany.',
         },
       ],
       link: [

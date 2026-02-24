@@ -8,7 +8,7 @@
         Kevin Sommer
       </h1>
       <p class="text-terminal-dim leading-relaxed max-w-2xl">
-        Full Stack Developer based in Düsseldorf. I enjoy building tools and interfaces that are
+        Full Stack Developer based in Berlin. I enjoy building tools and interfaces that are
         both functional and well-crafted. M.Sc. in Computer Science from RWTH Aachen University.
       </p>
     </section>
@@ -80,6 +80,6 @@ import { workExperience, education, skills } from '~/data/resume'
 
 useSeoMeta({
   title: 'About — Kevin Sommer',
-  description: 'Full Stack Developer based in Düsseldorf, Germany.',
+  description: 'Full Stack Developer based in Berlin, Germany.',
 })
 </script>

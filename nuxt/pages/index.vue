@@ -4,7 +4,7 @@
     <!-- ─── Hero ──────────────────────────────────────────── -->
     <section class="mb-32 opacity-0 animate-[fade-up_0.6s_ease-out_forwards]">
       <p class="text-terminal-dim text-sm mb-5">
-        Full Stack Developer &middot; Düsseldorf, Germany
+        Full Stack Developer &middot; Berlin, Germany
       </p>
       <h1 class="text-5xl md:text-7xl font-bold text-terminal-text leading-tight tracking-tight mb-8">
         Kevin Sommer
