@@ -1,7 +1,13 @@
+export interface ProjectSection {
+  heading?: string
+  body: string
+}
+
 export interface Project {
   slug: string
   title: string
   description: string
+  longDescription: ProjectSection[]
   tags: string[]
   img?: string
   github?: string
@@ -15,6 +21,19 @@ export const projects: Project[] = [
     title: 'Strava Heatmap Animation',
     description:
       'A web app that lets Strava users create custom chronological animations of their activities — inspired by a viral Reddit post mapping 5 years of cycling.',
+    longDescription: [
+      {
+        body: 'This app is inspired by a Reddit post from a London-based cyclist who mapped all of his bike rides over the course of 5 years and displayed them chronologically in a video. As a passionate runner and avid Strava user, I had the idea of building a web app that lets any Strava user do the same — without needing technical tools like QGIS.',
+      },
+      {
+        heading: 'Strava API',
+        body: 'Strava provides a public API that integrates seamlessly into any project. Using OAuth2, users authenticate and the app fetches all their activities with the corresponding GPS polylines.',
+      },
+      {
+        heading: 'From GIF generator to Leaflet',
+        body: 'My first approach was a GIF generator using matplotlib and cartopy. It required a box selection on a map to define lat/lon bounds, then rendered polylines server-side. It technically worked but performance was terrible — 30 seconds for 200+ runs, single-user only, and the server crashed frequently. Switching to Leaflet solved everything. The polylines are drawn sequentially in the browser, performance is near-instant, and the server is only needed for authentication. The map camera follows activities outside the current view automatically, and each activity shows its title, date, and distance.',
+      },
+    ],
     tags: ['React', 'FastAPI', 'Strava API', 'Leaflet'],
     img: '/assets/strava-heatmap-screenshot.png',
     github: 'https://github.com/kevsommer/strava-procedural-heatmap',
@@ -26,6 +45,19 @@ export const projects: Project[] = [
     title: 'Nova Festival Website',
     description:
       'An immersive 3D festival website built with Nuxt, Three.js and TresJs — featuring an interactive model of the festival grounds users can explore.',
+    longDescription: [
+      {
+        body: 'The Nova Festival Website creates an immersive online experience for a small private festival. It uses Nuxt, Three.js, and TresJs to bring the festival grounds to life in an interactive 3D model.',
+      },
+      {
+        heading: 'Interactive 3D model',
+        body: 'The website showcases a detailed 3D model of the festival grounds, letting users explore different areas and get a feel for the atmosphere before they arrive. Users can interact with stages, food stalls, and art installations to get additional information.',
+      },
+      {
+        heading: 'Tech stack',
+        body: 'Nuxt handles server-side rendering and routing. TresJs, a high-level library built on top of Three.js, provides cleaner abstractions for building and managing complex 3D scenes within a Vue component tree.',
+      },
+    ],
     tags: ['Nuxt', 'Three.js', 'TresJs', 'Vue'],
     img: '/assets/nova-website-screenshot.png',
     github: 'https://github.com/kevsommer/nova-website',
@@ -37,6 +69,19 @@ export const projects: Project[] = [
     title: 'Ukiyo Mash',
     description:
       'An ELO-ranking app for Japanese woodblock print artworks. Users vote head-to-head between prints sourced from the Metropolitan Museum of Art API.',
+    longDescription: [
+      {
+        body: 'The idea stems from The Social Network, where Mark builds an ELO ranking website. During my bachelor thesis I had used the Metropolitan Museum of Art Collection API several times — it provides an interface to hundreds of thousands of artworks — so combining the two felt natural.',
+      },
+      {
+        heading: 'Voting',
+        body: 'Users are shown two ukiyo-e prints side by side with their image and meta information. A link to the Met website lets users read more about each artwork. After a vote, the server applies the ELO formula to update both artworks\' scores in the SQLite database.',
+      },
+      {
+        heading: 'Ranking',
+        body: 'A separate ranking page lets users browse all available artworks, compare their ELO scores, and look them up on the Metropolitan Museum website.',
+      },
+    ],
     tags: ['React', 'FastAPI', 'SQLite'],
     img: '/assets/ukiyo/example_ukiyo.jpg',
     github: 'https://github.com/kevsommer/ukiyo-mash',
@@ -48,9 +93,22 @@ export const projects: Project[] = [
     title: 'Arcade Space Shooter',
     description:
       'A pixel art space shoot-em-up built with Pygame. Navigate a spaceship through enemies and asteroids, collect power-ups, and set high scores.',
+    longDescription: [
+      {
+        body: 'A pixel art space shooter inspired by the Lost Viking mini-game from StarCraft II. The player controls a futuristic spaceship navigating through a cosmic battlefield filled with asteroids and enemy spacecraft. Several spaceship sprites were designed from scratch in Aseprite.',
+      },
+      {
+        heading: 'Power-up mechanism',
+        body: 'When the player collects a power-up, the spaceship gains temporary enhancements — increased firepower, additional lives, or a shield for protection. These can be used strategically to push through harder enemy waves.',
+      },
+      {
+        heading: 'Guided missile mechanism',
+        body: 'The brown enemy ship is especially challenging: it fires guided missiles that track the player\'s position. The current implementation adjusts direction based on the player\'s location each frame. More sophisticated path-prediction algorithms could make these enemies significantly harder.',
+      },
+    ],
     tags: ['Python', 'Pygame'],
     img: '/assets/arcade-game-screenshot.png',
-    github: 'https://github.com/kevsommer/ukiyo-mash',
+    github: 'https://github.com/kevsommer/arcade-space-shooter',
     featured: false,
   },
 ]
