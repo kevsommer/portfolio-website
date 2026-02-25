@@ -66,7 +66,7 @@
         >
           <span class="text-terminal-cyan text-sm w-20 shrink-0 capitalize pt-0.5">{{ key }}</span>
           <div class="flex flex-wrap gap-1.5">
-            <span v-for="val in values" :key="val" class="tag">{{ val }}</span>
+            <TechTag v-for="val in values" :key="val" :tag="val" />
           </div>
         </div>
       </div>

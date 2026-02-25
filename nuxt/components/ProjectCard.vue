@@ -34,7 +34,7 @@
       <p class="text-terminal-dim text-xs leading-relaxed flex-1">{{ project.description }}</p>
 
       <div class="flex flex-wrap gap-1.5">
-        <span v-for="tag in project.tags" :key="tag" class="tag">{{ tag }}</span>
+        <TechTag v-for="tag in project.tags" :key="tag" :tag="tag" />
       </div>
     </div>
   </NuxtLink>

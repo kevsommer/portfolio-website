@@ -23,7 +23,7 @@
         <p class="section-label">{{ project.title }}</p>
 
         <div class="flex flex-wrap gap-1.5 mb-8">
-          <span v-for="tag in project.tags" :key="tag" class="tag">{{ tag }}</span>
+          <TechTag v-for="tag in project.tags" :key="tag" :tag="tag" />
         </div>
 
         <div class="space-y-6 text-xs text-terminal-dim leading-relaxed mb-8">
