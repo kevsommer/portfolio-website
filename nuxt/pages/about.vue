@@ -4,13 +4,22 @@
     <!-- ─── Intro ─────────────────────────────────────────── -->
     <section class="mb-24">
       <p class="section-label">About</p>
-      <h1 class="text-4xl md:text-5xl font-bold text-terminal-text leading-tight tracking-tight mb-8">
-        Kevin Sommer
-      </h1>
-      <p class="text-terminal-dim leading-relaxed max-w-2xl">
-        Full Stack Developer based in Berlin. I enjoy building tools and interfaces that are
-        both functional and well-crafted. M.Sc. in Computer Science from RWTH Aachen University.
-      </p>
+      <div class="flex flex-col md:flex-row md:items-start gap-10">
+        <img
+          src="/portrait.jpg"
+          alt="Kevin Sommer"
+          class="w-36 h-36 rounded-full object-cover border border-terminal-line shrink-0"
+        />
+        <div>
+          <h1 class="text-4xl md:text-5xl font-bold text-terminal-text leading-tight tracking-tight mb-8">
+            Kevin Sommer
+          </h1>
+          <p class="text-terminal-dim leading-relaxed max-w-2xl">
+            Full Stack Developer based in Berlin. I enjoy building tools and interfaces that are
+            both functional and well-crafted. M.Sc. in Computer Science from RWTH Aachen University.
+          </p>
+        </div>
+      </div>
     </section>
 
     <!-- ─── Experience ───────────────────────────────────── -->

@@ -3,12 +3,21 @@
 
     <!-- ─── Hero ──────────────────────────────────────────── -->
     <section class="mb-32 opacity-0 animate-[fade-up_0.6s_ease-out_forwards]">
-      <p class="text-terminal-dim text-sm mb-5">
-        Full Stack Developer &middot; Berlin, Germany
-      </p>
-      <h1 class="text-5xl md:text-7xl font-bold text-terminal-text leading-tight tracking-tight mb-8">
-        Kevin Sommer
-      </h1>
+      <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-10 mb-8">
+        <div class="text-center md:text-left">
+          <p class="text-terminal-dim text-sm mb-5">
+            Full Stack Developer &middot; Berlin, Germany
+          </p>
+          <h1 class="text-5xl md:text-7xl font-bold text-terminal-text leading-tight tracking-tight">
+            Kevin Sommer
+          </h1>
+        </div>
+        <img
+          src="/portrait.jpg"
+          alt="Kevin Sommer"
+          class="rounded-lg md:rounded-2xl border border-terminal-line shrink-0 md:mt-2 mx-auto md:mx-0 max-w-[200px] md:max-w-none md:max-h-64 md:w-auto"
+        />
+      </div>
       <p class="text-terminal-dim leading-relaxed max-w-lg mb-10">
         I build web applications with a focus on clean interfaces and solid backends.
         Currently working at Modell Aachen.
