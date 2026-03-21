@@ -23,11 +23,15 @@ export const workExperience: WorkExperience[] = [
     role: 'Full Stack Developer',
     company: 'Modell Aachen',
     period: 'Sep 2024 – Present',
+    description:
+    'Worked on a SaaS application with a large legacy codebase, using Elixir, Perl and Vue. Applied DDD and TDD practices to reduce coupling and manage complexity.',
   },
   {
     role: 'Frontend Developer',
     company: 'Modell Aachen',
     period: 'Jul 2023 – Aug 2024',
+    description:
+      'Built and maintained frontend interfaces using Vue, improved code quality, by developing custom eslint rules, implementing a component library and migrated large parts of the aging codebase.',
   },
   {
     role: 'Frontend Developer',
