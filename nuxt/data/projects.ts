@@ -17,6 +17,22 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: 'runplanner',
+    title: 'RunPlanner',
+    description:
+      'A web app that manages running plans and tracks progress. Users can create custom plans, log runs, and visualize their training history. Built with Vue and a Go Gin backend.',
+    longDescription: [
+      {
+        body: 'RunPlanner is a web app designed to help runners manage their training plans and track their progress. It allows users to create custom running plans, log their runs, and visualize their training history. The app also features an AI-powered plan generator that creates personalized running plans based on user goals and preferences.',
+      },
+    ],
+    tags: ['Vue', 'Go', 'Gin'],
+    img: '/assets/runplanner-screenshot.png',
+    github: 'https://github.com/kevsommer/runplanner',
+    live: 'https://run.kevinsommer.com',
+    featured: true,
+  },
+  {
     slug: 'strava-heatmap',
     title: 'Strava Heatmap Animation',
     description:

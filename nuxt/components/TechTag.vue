@@ -20,6 +20,7 @@ const iconMap: Record<string, string> = {
   'Elixir': 'devicon:elixir',
   'FastAPI': 'devicon:fastapi',
   'Git': 'devicon:git',
+  'Go': 'devicon:go',
   'Docker': 'devicon:docker',
   'SQLite': 'devicon:sqlite',
   'Three.js': 'devicon:threejs',
