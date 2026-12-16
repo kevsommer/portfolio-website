@@ -17,6 +17,91 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: 'dubstation',
+    title: 'Dubstation',
+    description:
+      'Endless dub techno written in Strudel and played live in the browser, with DJ-style crossfades between tracks and generative visuals.',
+    longDescription: [
+      {
+        body: 'Dubstation is a browser radio for dub techno. There are no audio files of finished songs: every track is Strudel code that gets synthesised live, and you can read the code next to the player or open it in strudel.cc.',
+      },
+      {
+        heading: 'Generating tracks',
+        body: 'A seeded generator writes complete tracks, choosing key, tempo, chord progression, synths, echo timing, drums, bass and atmosphere. Together with a handful of hand-written songs it fills a stockpile of 100 tracks, and new ones can be generated on demand.',
+      },
+      {
+        heading: 'Crossfades and visuals',
+        body: 'All songs run on a single Strudel scheduler as decks. A crossfade is two decks overlapping with equal-power volume curves while the tempo glides between them. Animated geometric patterns, a note view and an equaliser follow the music.',
+      },
+    ],
+    tags: ['Nuxt', 'Vue', 'Strudel', 'Web Audio'],
+    img: '/assets/dubstation-screenshot.jpg',
+    live: 'https://dubstation.kevinsommer.com',
+    featured: true,
+  },
+  {
+    slug: 'database-tutorial',
+    title: 'Database Tutorial, Visualised',
+    description:
+      'An interactive walkthrough of building a SQLite clone in C. Each step runs the real code as WebAssembly and shows what happens inside the database.',
+    longDescription: [
+      {
+        body: 'Based on Let\'s Build a Simple Database by Connor Stack. Each part\'s C code is compiled to WebAssembly and runs in a terminal in your browser, so you can try every stage of the database as you read about it.',
+      },
+      {
+        heading: 'Looking inside',
+        body: 'While you type, the page shows the database\'s pages, the page cache and the live B-tree. Click a node to see its header fields and a colour-coded hex dump.',
+      },
+      {
+        heading: 'Beyond the tutorial',
+        body: 'Five extra parts continue where the original ends: a parser, WHERE clauses with a small query planner, multiple tables, column types and joins.',
+      },
+    ],
+    tags: ['Vue', 'TypeScript', 'C', 'WebAssembly'],
+    img: '/assets/db-tutorial-screenshot.jpg',
+    live: 'https://database-tutorial.kevinsommer.com',
+    featured: true,
+  },
+  {
+    slug: 'zest',
+    title: 'Zest',
+    description:
+      'An offline-first workout tracker PWA with weekly streaks, goals, celebrations and collectable pixel-art creatures.',
+    longDescription: [
+      {
+        body: 'Zest is a small, cheerful workout tracker. You log or plan workouts, keep a weekly streak going and unlock pixel-art creatures by showing up.',
+      },
+      {
+        heading: 'Offline first',
+        body: 'The app is installable and works without a connection, storing data in IndexedDB. An optional account backs it up and syncs it across devices: changes are queued in an outbox and conflicts are resolved per record.',
+      },
+    ],
+    tags: ['React', 'TypeScript', 'FastAPI', 'SQLite', 'PWA'],
+    img: '/assets/zest-screenshot.jpg',
+    live: 'https://zest.kevinsommer.com',
+    featured: true,
+  },
+  {
+    slug: 'runkit',
+    title: 'RunKit',
+    description:
+      'A mobile-first PWA that tells runners what to wear, based on the forecast during their run, and explains why.',
+    longDescription: [
+      {
+        body: 'RunKit answers one question: I\'m going for a run, what should I wear? It looks at the forecast for the time you are actually out, not just the current temperature.',
+      },
+      {
+        heading: 'Recommendation',
+        body: 'Run type, duration, wind, rain and your personal temperature preference all feed into the outfit, and the app explains the reasoning. Weather data comes from Open-Meteo, so no account or API key is needed.',
+      },
+    ],
+    tags: ['Next.js', 'React', 'TypeScript', 'PWA'],
+    img: '/assets/runkit-screenshot.jpg',
+    github: 'https://github.com/kevsommer/runkit',
+    live: 'https://runkit-nu.vercel.app',
+    featured: true,
+  },
+  {
     slug: 'runplanner',
     title: 'RunPlanner',
     description:

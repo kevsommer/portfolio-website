@@ -1,5 +1,5 @@
 <template>
-  <NuxtLink :to="`/work/${project.slug}`" class="card flex flex-col group">
+  <div class="card relative flex flex-col group">
     <div v-if="project.img" class="overflow-hidden border-b border-white/5">
       <img
         :src="project.img"
@@ -10,15 +10,17 @@
 
     <div class="p-6 flex flex-col gap-4 flex-1">
       <div class="flex items-start justify-between gap-4">
-        <h3 class="text-terminal-text font-medium text-sm leading-snug">{{ project.title }}</h3>
-        <div class="flex items-center gap-3 text-xs text-terminal-dim shrink-0">
+        <h3 class="text-terminal-text font-medium text-sm leading-snug">
+          <!-- after:inset-0 stretches this link over the whole card, so the other links aren't nested inside it -->
+          <NuxtLink :to="`/work/${project.slug}`" class="after:absolute after:inset-0">{{ project.title }}</NuxtLink>
+        </h3>
+        <div class="relative z-10 flex items-center gap-3 text-xs text-terminal-dim shrink-0">
           <a
             v-if="project.live"
             :href="project.live"
             target="_blank"
             rel="noopener noreferrer"
             class="hover:text-terminal-cyan transition-colors duration-200"
-            @click.stop
           >↗</a>
           <a
             v-if="project.github"
@@ -26,7 +28,6 @@
             target="_blank"
             rel="noopener noreferrer"
             class="hover:text-terminal-cyan transition-colors duration-200"
-            @click.stop
           >gh</a>
         </div>
       </div>
@@ -37,7 +38,7 @@
         <TechTag v-for="tag in project.tags" :key="tag" :tag="tag" />
       </div>
     </div>
-  </NuxtLink>
+  </div>
 </template>
 
 <script setup lang="ts">

@@ -25,6 +25,8 @@ const iconMap: Record<string, string> = {
   'SQLite': 'devicon:sqlite',
   'Three.js': 'devicon:threejs',
   'Perl': 'devicon:perl',
+  'C': 'devicon:c',
+  'WebAssembly': 'devicon:wasm',
 }
 
 const icon = computed(() => iconMap[props.tag])
