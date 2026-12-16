@@ -102,6 +102,25 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: 'kiebitz',
+    title: 'Kiebitz',
+    description:
+      'My bird photo library in German and English, browsable by gallery, timeline, species and map.',
+    longDescription: [
+      {
+        body: 'Kiebitz (German for lapwing) is where I collect my bird photos. You can browse them as a gallery, along a timeline, by species or on a map, and search by species or place in German and English.',
+      },
+      {
+        heading: 'Architecture',
+        body: 'The gallery is a static Vue PWA. Photos and a catalogue file are served from Cloudflare R2 through a Worker, so viewing keeps working even when the backend is down. A Hono API with SQLite handles uploads behind a passkey login and generates the image sizes with sharp.',
+      },
+    ],
+    tags: ['Vue', 'TypeScript', 'Hono', 'SQLite', 'Cloudflare'],
+    img: '/assets/kiebitz-screenshot.jpg',
+    live: 'https://kiebitz.kevinsommer.com',
+    featured: true,
+  },
+  {
     slug: 'runplanner',
     title: 'RunPlanner',
     description:
